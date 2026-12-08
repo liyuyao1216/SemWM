@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+outputs/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.safetensors
